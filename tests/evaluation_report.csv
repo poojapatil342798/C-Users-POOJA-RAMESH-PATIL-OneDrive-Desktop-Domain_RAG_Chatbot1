@@ -1,0 +1,6 @@
+﻿question,expected_keyword,status,retrieved_sources
+What is Artificial Intelligence?,computer science,PASS,"Basic_AI_Introduction.pdf, Sample_AI_Study.pdf"
+What is Machine Learning?,patterns,PASS,"Basic_AI_Introduction.pdf, Sample_AI_Study.pdf"
+What is Natural Language Processing?,human language,PASS,"Sample_AI_Study.pdf, Basic_AI_Introduction.pdf"
+What is training data?,examples,PASS,"Sample_AI_Study.pdf, Basic_AI_Introduction.pdf"
+What are the types of AI?,Narrow AI,PASS,Basic_AI_Introduction.pdf
